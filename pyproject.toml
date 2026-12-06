@@ -14,6 +14,7 @@ maintainers = [
     {name = "Jared Dillard", email = "jared.dillard@gmail.com"},
 ]
 classifiers=[
+    "Development Status :: 7 - Inactive",
     "Framework :: Sphinx :: Extension",
     "License :: OSI Approved :: BSD License",
     "Programming Language :: Python :: 3.7",
@@ -23,7 +24,7 @@ classifiers=[
     "Programming Language :: Python :: 3.11",
     "Topic :: Documentation :: Sphinx",
 ]
-license = {text = "MIT"}
+license = {text = "BSD-3-Clause"}
 readme = "README.rst"
 dynamic = [
     "version",

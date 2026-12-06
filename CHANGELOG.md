@@ -9,6 +9,8 @@ Changelog
 * Deprecate project in favor of
   [sphinx-last-updated-by-git](https://github.com/mgeier/sphinx-last-updated-by-git)
   and add migration steps to the **README**
+* Add `Development Status :: 7 - Inactive` classifier
+* Fix license metadata to BSD-3-Clause
 
 0.4.0
 -----
