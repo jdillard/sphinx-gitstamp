@@ -15,7 +15,7 @@ from pathlib import Path
 
 from sphinx import errors
 
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 
 # Gets the datestamp of the latest commit on the given file
 # Converts the datestamp into something more readable

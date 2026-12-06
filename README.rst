@@ -7,6 +7,48 @@ your Sphinx documentation.
 
 |PyPI version| |Downloads| |Code style: Black| |Parallel Safe|
 
+.. warning::
+
+   **This project is deprecated and no longer maintained.**
+   Please use `sphinx-last-updated-by-git`_ instead. It provides the same
+   functionality plus dependency tracking (included files, images, etc.),
+   shallow clone detection, timezone support, and uses Sphinx's standard
+   ``last_updated`` template variable, so many themes display it out of
+   the box.
+
+Migrating to sphinx-last-updated-by-git
+---------------------------------------
+
+1. Swap the package::
+
+       pip uninstall sphinx-gitstamp
+       pip install sphinx-last-updated-by-git
+
+2. In **conf.py**, replace the extension:
+
+   .. code-block:: python
+
+      extensions = ['sphinx_last_updated_by_git']  # was 'sphinx_gitstamp'
+
+3. Replace ``gitstamp_fmt`` with Sphinx's built-in ``html_last_updated_fmt``:
+
+   .. code-block:: python
+
+      html_last_updated_fmt = "%b %d, %Y"  # was gitstamp_fmt
+
+4. In your templates, replace ``gitstamp`` with ``last_updated``:
+
+   .. code-block:: jinja
+
+      {%- if last_updated %} This page was last updated on {{ last_updated }}. {%- endif %}
+
+   If your theme already displays ``last_updated``, you can remove the custom
+   template code entirely.
+
+5. If you build from a shallow clone (e.g. GitHub Actions, Read the Docs),
+   fetch full history so dates are correct. See the
+   `sphinx-last-updated-by-git`_ README for details.
+
 Installing
 ----------
 
@@ -59,6 +101,7 @@ University (http://www.cmu.edu/computing/).
 .. _language: https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-language
 .. _LICENSE: LICENSE
 .. _Sphinx: http://sphinx-doc.org/
+.. _sphinx-last-updated-by-git: https://github.com/mgeier/sphinx-last-updated-by-git
 .. _time format: https://docs.python.org/2/library/time.html#time.strftime
 
 .. |PyPI version| image:: https://img.shields.io/pypi/v/sphinx-gitstamp.svg

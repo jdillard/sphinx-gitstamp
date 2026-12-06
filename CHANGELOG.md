@@ -1,6 +1,15 @@
 Changelog
 =========
 
+0.4.1
+-----
+
+*Release date: 2026-12-05*
+
+* Deprecate project in favor of
+  [sphinx-last-updated-by-git](https://github.com/mgeier/sphinx-last-updated-by-git)
+  and add migration steps to the **README**
+
 0.4.0
 -----
 
